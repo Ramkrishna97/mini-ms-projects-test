@@ -2,9 +2,9 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/STUDENT-MS.main.iml" filepath="$PROJECT_DIR$/.idea/modules/STUDENT-MS.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/STUDENT-MS.test.iml" filepath="$PROJECT_DIR$/.idea/modules/STUDENT-MS.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/mini-ms-services.iml" filepath="$PROJECT_DIR$/.idea/mini-ms-services.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/student-ms.main.iml" filepath="$PROJECT_DIR$/.idea/modules/student-ms.main.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/student-ms.test.iml" filepath="$PROJECT_DIR$/.idea/modules/student-ms.test.iml" />
     </modules>
   </component>
 </project>
