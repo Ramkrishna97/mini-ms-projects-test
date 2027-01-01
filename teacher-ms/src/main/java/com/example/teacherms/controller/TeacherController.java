@@ -1,5 +1,6 @@
 package com.example.teacherms.controller;
 
+import com.example.teacherms.entity.Student;
 import com.example.teacherms.entity.Teacher;
 import com.example.teacherms.service.TeacherService;
 import org.springframework.http.ResponseEntity;
@@ -47,4 +48,5 @@ public class TeacherController {
         teacherService.deleteAll();
         return ResponseEntity.noContent().build();
     }
+
 }
