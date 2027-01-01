@@ -6,6 +6,7 @@
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/STUDENT-MS.main.iml" filepath="$PROJECT_DIR$/.idea/modules/STUDENT-MS.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/STUDENT-MS.test.iml" filepath="$PROJECT_DIR$/.idea/modules/STUDENT-MS.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/TEACHER-MS.iml" filepath="$PROJECT_DIR$/.idea/modules/TEACHER-MS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/TEACHER-MS.main.iml" filepath="$PROJECT_DIR$/.idea/modules/TEACHER-MS.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/mini-ms-services.iml" filepath="$PROJECT_DIR$/.idea/mini-ms-services.iml" />
     </modules>
   </component>
